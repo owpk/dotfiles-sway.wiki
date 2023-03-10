@@ -2,9 +2,7 @@ Welcome to the dotfiles-sway wiki!
 - screen fragment screenshot  
 ```win + y```
 - screen fragment to gif record
-```from terminal
-gif -g
-```
+```#from terminal gif -g```
 - notifications 
 - functional keys control
 - fast translation
